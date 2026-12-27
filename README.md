@@ -21,4 +21,5 @@ Undergraduate student in **D4 Elektronika Instrumentasi** at Politeknik Teknolog
 
 ### 📫 Connect with Me
 - **GitHub:** [@sofiaatifah2710-create](https://github.com/sofiaatifah2710-create)
-- **LinkedIn / Email:** *(tambahkan link LinkedIn atau email profesionalmu di sini)*
+- **LinkedIn:** [Sofia Atifah](https://www.linkedin.com/feed/)
+- **Email:** [sofiaatifah2710@gmail.com](mailto:sofiaatifah2710@gmail.com)
